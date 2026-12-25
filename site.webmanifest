@@ -1,7 +1,7 @@
 {
- "name": "DILLI: Terminal 3",
+ "name": "DILLI",
  "short_name": "Dilli",
- "description": "घूमो, लड़ो, भागो, हिंदी में बात करो। IGI Terminal 3 in 3D. Free, on your phone or laptop.",
+ "description": "टर्मिनल 3 से गुड़गाँव तक, असली सड़कें, असली गलियाँ। Real Delhi and Gurgaon in 3D. Free, on your phone or laptop.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
