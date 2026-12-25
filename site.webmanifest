@@ -1,0 +1,37 @@
+{
+ "name": "DILLI: Terminal 3",
+ "short_name": "Dilli",
+ "description": "घूमो, लड़ो, भागो, हिंदी में बात करो। IGI Terminal 3 in 3D. Free, on your phone or laptop.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#0e0d0b",
+ "theme_color": "#0e0d0b",
+ "lang": "hi",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
