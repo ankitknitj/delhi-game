@@ -1,7 +1,7 @@
 {
- "name": "DILLI",
- "short_name": "Dilli",
- "description": "टर्मिनल 3 से गुड़गाँव तक, असली सड़कें, असली गलियाँ। Real Delhi and Gurgaon in 3D. Free, on your phone or laptop.",
+ "name": "RAJDHANI",
+ "short_name": "Rajdhani",
+ "description": "दिल्ली किसी की नहीं सुनती। The real Delhi and Gurgaon as an open world 3D game. Free, on your phone or laptop.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
