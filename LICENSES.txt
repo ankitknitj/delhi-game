@@ -1,4 +1,4 @@
-DILLI, Chapter 1: Terminal 3. Third party material used in this game.
+RAJDHANI. Third party material used in this game.
 
 1. Microsoft Rocketbox Avatar Library (people and recorded movements in assets/people and assets/anims.bin, recoloured and converted)
 MIT License
@@ -9,11 +9,140 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 2. three.js, MIT License, Copyright (c) 2010-2025 three.js authors. Files in js/lib. Same licence text as in 1.
 fflate, MIT License, Copyright (c) 2023 Arjun Barrett (unpacks the data files). Same licence text as in 1.
+meshoptimizer 1.3 (the part that makes simpler shapes for things far away), MIT License, Copyright (c) 2016-2026 Arseny Kapoulkine. Same licence text as in 1.
 
-3. Kokoro 82M text to speech model, Apache License 2.0. The voices in assets/voices.mp3, assets/pa.mp3 and assets/murmur.mp3 were made with it.
+3. Kokoro 82M text to speech model, Apache License 2.0. The voices in assets/pa.mp3 and assets/murmur.mp3 were made with it.
+VoxCPM2 text to speech model (OpenBMB), Apache License 2.0. Voices of people in city/v.mp3. All voices were invented from a written description, none is a copy of a real person.
+Voices of people in the folder city/voice: maya2-native-fast, a small version of maya-research/maya2-native (Maya Research), Apache License 2.0. It includes a decoder converted from kyutai/mimi (Kyutai, CC BY 4.0), a backbone that started from Qwen3-1.7B-Base (Qwen team, Apache License 2.0) and a speaker part from speechbrain/spkrec-ecapa-voxceleb (SpeechBrain, Apache License 2.0). Its own ready voices were used.
+Bhojpuri and Haryanvi voices in the same folder: svara-tts-v1 (Kenpath), Apache License 2.0, with a community add-on for Haryanvi, based on canopylabs/3b-hi-ft-research_release (Canopy Labs) and the SNAC decoder (Hubert Siuzdak, MIT License). Their own ready voices were used.
+No voice of a real person was copied for this game.
+FLUX.2 klein 4B picture model (Black Forest Labs), Apache License 2.0. The pictures in the folder art, the house fronts, shop insides and goods (city/walls, fronts, rooms, kit), the shelves, posters and wall pictures in the terminal (city/air) and the faces of the people (city/faces.webp). These people do not exist.
+The drawn loading pictures (folder art) were made larger with Real-ESRGAN, model realesr-animevideov3 (Xintao Wang), BSD 3-Clause License. The people in them are characters of this game. They do not exist.
+The house and shop pictures (files city/wallf/*) were made sharper with Real-ESRGAN, model realesr-general-x4v3 (Xintao Wang), BSD 3-Clause License.
+ACE-Step 1.5 music model, MIT License. All music and songs in the films and on the car radio were made for this game with our own words. They copy no existing song.
+Depth Anything V2 Small, Apache License 2.0. Used only while making the films, the relief of the walls and the goods.
+MediaPipe Face Mesh (Google), Apache License 2.0. Used only while making the faces, to lay the drawn faces onto the heads.
 
 4. OpenStreetMap data (outline of the terminal, gates, doors, roads), (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0. https://www.openstreetmap.org/copyright
 
 5. Fonts: Hind, Poppins, Playfair Display, Rozha One. SIL Open Font License 1.1. Files in assets/fonts. Licence text: https://openfontlicense.org
 
+6. The city around the airport (folder city):
+Roads, names, metro, shops and places: OpenStreetMap, (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0. The map files of this game made from it (city/*.bin, city/mapbg.webp) are offered under the same licence.
+House shapes: Google Open Buildings v3 (CC BY 4.0) and Overture Maps Foundation (buildings, places: ODbL 1.0 and CDLA Permissive 2.0), changed and joined by me.
+Trees: tree canopy height map by Meta and the World Resources Institute (CC BY 4.0).
+Bus routes: Open Transit Data Delhi, Government of NCT of Delhi and IIIT Delhi.
+Ground pictures: ambientCG.com and Poly Haven (CC0). Triangles: earcut, ISC License, (c) Mapbox.
+Voices in city/v.mp3: VoxCPM2 and Kokoro, as in 3.
+
+7. 3D models (Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/). I changed all of them: new proportions, parts, colours, fewer triangles. Files city/veh*.bin, city/ride.bin.
+"Generic passenger car pack" by Comrade1280, https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5
+"Modern Hatchback - Low Poly model" by Daniel Zhabotinsky, https://sketchfab.com/3d-models/055ff8a21b8d4d279debca089e2fafcd
+"Generic sedan 2010 - Low poly model" by Daniel Zhabotinsky, https://sketchfab.com/3d-models/7fd6e15785fa4aa9bfd6e31eb7c97ba6
+"Generic SUV - Low poly model" by Daniel Zhabotinsky, https://sketchfab.com/3d-models/2866efdfa943484391ef8313768e074d
+"City Compact '95 - Low poly model" by Daniel Zhabotinsky, https://sketchfab.com/3d-models/122a22d210234596ad23623588d0d166
+"Generic Japan pickup - Low poly model" by Daniel Zhabotinsky, https://sketchfab.com/3d-models/ca1962844c344c048d5dd90d5750a610
+"Generic Kei car remastered" by ahadika, https://sketchfab.com/3d-models/6689ab2bf0f244808efcbe6baf31b7de
+"Autorickshaw1" by IanWhittaker, https://sketchfab.com/3d-models/51e82b5a013e4eb182a5ba69cef13b5a
+"Red Motorbike" by Finley Searle, https://sketchfab.com/3d-models/0335a2fffa8a468ba881cbb97b7526d0
+"Motorcycle Bonda" by TraianDumbrava, https://sketchfab.com/3d-models/290e77e5a7f44a47aa76910e59dfc806
+"Red Motorcycle" by dgeraci, https://sketchfab.com/3d-models/622a6275e0154c92969795ea4d7ae7f0
+"3December - Day2 - Scooter" by Robbe Vlaeminck, https://sketchfab.com/3d-models/5493bede3f334fe6942d7eef561171e2
+"Old Scooter" by Nadia Ribitis, https://sketchfab.com/3d-models/5e9b5072b2224ba982366490ad5f31d9
+Things on the street (file city/dirt.bin), same licence, all changed: fewer triangles, new colours, several baked into relief or pictures:
+"Stack Of Bricks (Game Ready / 2K PBR)" by Meerschaum Digital, https://sketchfab.com/3d-models/1a9092ab6cb243d990fddad116f04825
+"Low Poly Heap of construction debris bricks" by Arthur.Zim, https://sketchfab.com/3d-models/042bc78e7d1d4275b3cd87e97f35d11c
+"Red Brick Pile Rubble Debris" by SPACESCAN, https://sketchfab.com/3d-models/a61ea99ff8da40c8998741afb8a57a84
+"Heap of construction old debris bricks - remake" by RaynaudL, https://sketchfab.com/3d-models/0ab5415789a1454a925d82f0650910ff
+"A pile of sand" by 3dhdscan, https://sketchfab.com/3d-models/107f6a1f6aa74449bcd32ef136311d86
+"Sack_v2" by TheDrone, https://sketchfab.com/3d-models/74f60f70effb486faf645519b3dae1a9
+"photogrammetry cloth sack with stones" by vicente betoret ferrero, https://sketchfab.com/3d-models/2bbb50750f9845399f8948916986979f
+"Sandbag broken photogrammetry" by vicente betoret ferrero, https://sketchfab.com/3d-models/752cf7c1ff0444ba8a9920f6ca2f57b1
+"Trash Bag v2 free" by George B, https://sketchfab.com/3d-models/9ef36ddf03bb4db99bc32a369cc2c871
+"Garbage bags" by DJMaesen, https://sketchfab.com/3d-models/9e769751ac3a4b6a893a5719349b78ca
+"Old Paper & Cardboard Boxes" by TooManyDemons, https://sketchfab.com/3d-models/72a4804f8a4d4de18e59abb60b81c54f
+"Street Garbage" by Thunder, https://sketchfab.com/3d-models/ac3cbefaaaaa4719bd2410bffc2556bb
+"Simple Plastic Chair" by Artem P, https://sketchfab.com/3d-models/3f63a5ab46df4f78a5df646001a5fced
+"Old Stool" by Warkarma, https://sketchfab.com/3d-models/dcf46cf5b40341d1b69d3ef439040714
+"LPG Gas Cylinder" by lord_hypersonic, https://sketchfab.com/3d-models/18ca9f4949fa4682a530af2fa29f6191
+"Muddy tire" by Fabian van Dorst, https://sketchfab.com/3d-models/cca92aee71f34b52af361cc68e9418bb
+"Rusty Wheelbarrow" by MrM0lten, https://sketchfab.com/3d-models/2be2971dbfa742c292bfff11451d5bb8
+"Metal Bucket" by Cihan Gurbuz, https://sketchfab.com/3d-models/ca65bbda65534f3fb077951beee8ed3a
+"Old Soviet Transformer Low-Poly" by MrUnity, https://sketchfab.com/3d-models/13124cf4ef264a2eabe79b92679d6d49
+"Pile of Planks (Free/GameReady)" by Sebastian Webster, https://sketchfab.com/3d-models/025e9f1cb3bd4256ba7570aa991be29b
+"Concrete pipe (Game ready)" by PT34, https://sketchfab.com/3d-models/92d1cbc20e8c440aad9be60586d5efa6
+"Wooden vegetable crate" by aurelkillers1, https://sketchfab.com/3d-models/3cd5e9c8e7e4438db89169445afd7ccd
+"Cinderblock/concrete brick" by flw_ftw, https://sketchfab.com/3d-models/2358b37cb7d142dca00aff66c678f5cd
+"Rusty hatchbacks - Low poly props" by Daniel Zhabotinsky, https://sketchfab.com/3d-models/d0d2dda8447a475888c06a6d909c7aa2
+"Indian Bed (Charpayi)" by Prem Rastogi, https://sketchfab.com/3d-models/5dba679f351f47de9304ad5fdcd46116
+"Cow frame test" by Nyilonelycompany, https://sketchfab.com/3d-models/c5782e43dcf442718a25b49bed00f582 (made into a cow of Haryana by me: hump, loose skin, horns, coat, hair, rope, walking, eating and lying are mine)
+"Bull+motions" by Kapi777, https://sketchfab.com/3d-models/50982988cd354bfcb79f9820ba60a27b (hump, colours and the lying pose are mine)
+"Dog" by Yury Misiyuk, https://sketchfab.com/3d-models/a89b49b3d9c647a8805d8d5287f47f48 (made into the street dog of Delhi by me: longer legs, slim waist, ears, tail curled up, five coats, skeleton and all movements are mine)
+"Animated Dog, Shiba Inu" by quander, https://sketchfab.com/3d-models/9abfce885a834399b2c3ccaed51cd474 (made slimmer, colours and the walk are mine)
+"Nandi" by Francesco Coldesina, https://sketchfab.com/3d-models/2760803f9fb743d99a29b1b86c03e345
+"Classic Ganesh Low Poly" by Francesco Coldesina, https://sketchfab.com/3d-models/37fc3b7a25e9474c99cc06da7bc4c4ef
+"Devi" by Francesco Coldesina, https://sketchfab.com/3d-models/8a34ef555dda440aa2f3dbf618ef7542
+"Mig21" by manilov.ap, https://sketchfab.com/3d-models/4e2b33b33fcb43948c78783867e3b166 (new colours)
+"Low Poly Handpump" by _its_sagar_bro, https://sketchfab.com/3d-models/26483df062ef4343bbbdac0652ea9771
+
+Scanned trees, ground and street things (files city/kit*.*, city/kith/*, city/trees.webp, city/ground*.webp): made from free scans of Poly Haven (https://polyhaven.com, CC0) and ambientCG (https://ambientcg.com, CC0), with fewer triangles and smaller pictures. Trees: Island Tree 01 and 02, Tree Small 02, Jacaranda Tree. Things: exterior aircon unit, potted plants, planter pot clay, pachira aquatica, plastic crates, cardboard box, barrels, propane tank, small lpg tank, plastic monobloc chair, wooden stool, compost bag, cement bag, utility boxes, power box, modular electric cables, covered car, metal trash can, old tyre, wooden crate, security camera, water manhole cover, plastic bottle gallon, wicker basket, garden hose, painted wooden bench, shrubs, weeds and grass. Bark of the trees: Bark Brown 02, Japanese Camphor Bark, Bark Willow 02 and Japanese Zelkova Bark (Poly Haven, CC0), each made to repeat without a seam.
+Detailed stalls, push carts, the small shop, gates and doors of the old lane, the steel gates in Naraina and the tables, chairs, umbrellas, plant boxes and menu boards of Cyber Hub (files city/hero/*): my own models, with some scanned things and surfaces of Poly Haven (CC0). All packets, bottles, names and prices on them are invented. Also there: goods in front of the shops (g_*), electric poles with their cables (h_pole*), the rope cot, bricks and sand, the heap of rubbish (kha, mal, kud), heaps of broken bricks and mortar (h_mlb, h_mlb2, h_brk), trees with benches, lamp posts, bins and carts of Cyber Hub (h_*), police barricades (h_bar*). Own models; some parts (cement bag, spade, bucket, cardboard box, crates and others) are scanned things from Poly Haven, CC0.
+Floors, stone, carpet, cloth and metal in the terminal (files city/air/*): made from free scans of ambientCG and Poly Haven (CC0), with my own patterns on top.
+The relief of the house walls (city/walls*.webp) was calculated from the pictures with Depth Anything V2 Small, Apache License 2.0.
+
+Boards of companies in the game are my own jokes, not real adverts, and nobody paid for them. The local leaders on the festival boards and their party are invented. Phone numbers and number plates are not real. Police stations and the jail stand at their real places on the open map, their gates are drawn by me.
+
 This is a fan made game. It is not connected with or approved by Delhi International Airport, any airline, shop or police force. Names are used only to describe the real place. All people in it are invented.
+
+Sound of the landing clip in assets/audio/landing.mp3: recordings of Freesound.org users from the FSD50K collection, cut and mixed by me. All CC0 1.0:
+  "Stereo Jet Landing Sample 1.wav" by bigpickle51, https://freesound.org/s/262753/, CC0 1.0
+  "Jet Plane 6 (cleanest recording)" by cliftonmcarlson, https://freesound.org/s/251962/, CC0 1.0
+  "airplane01.flac" by Aiyumi, https://freesound.org/s/341113/, CC0 1.0
+  "Jet Takeoff 1.WAV" by bigpickle51, https://freesound.org/s/219466/, CC0 1.0
+  "Planes Idle" by cliftonmcarlson, https://freesound.org/s/251967/, CC0 1.0
+  "QF23 QANTAS A330 to Bangkok 3.WAV" by freesoundjon01, https://freesound.org/s/320786/, CC0 1.0
+  "car park skiding corner.wav" by martian, https://freesound.org/s/178889/, CC0 1.0
+  "Tires Squeaking.aif" by RutgerMuller, https://freesound.org/s/104026/, CC0 1.0
+  "tire_thump.wav" by ChemiCatz, https://freesound.org/s/267921/, CC0 1.0
+The two films (film/*.mp4): filmed picture by picture in this game. Voices: VoxCPM2 (OpenBMB, Apache License 2.0) and Maya 2 Native (Maya Research, Apache License 2.0), all invented, none is a copy of a real person. Music: my own themes, made with ACE-Step (MIT License). The rooms, the street in New Jersey, the tea stall and the roof are furnished with free scans of Poly Haven (https://polyhaven.com, CC0). The clouds under the aircraft are my own program. Sounds in the start film, recordings of Freesound.org users from the FSD50K collection, cut and mixed by me:
+  "Cow - Moo 1 - 96kHz.wav" by JarredGibb, https://freesound.org/s/233130/, CC0 1.0
+  "Crowd Cheer.wav" by Adam_N, https://freesound.org/s/346685/, CC0 1.0
+  "(suddenly) flying pigeons in Istanbul.mp3" by melc91, https://freesound.org/s/231270/, CC0 1.0
+Real street sounds in city/fx.mp3: recordings of Freesound.org users from the FSD50K collection (E. Fonseca et al., Zenodo 4060432). I cut, mixed and looped them. CC BY licences: https://creativecommons.org/licenses/by/3.0/
+  "TRAFFIC AMB AUTOS CROWS CROWD LITTLE.mp3" by gautamkeswani, https://freesound.org/s/427384/, CC BY 3.0
+  "Mumbai (Bombay) Street Sounds, Traffic" by dafiles, https://freesound.org/s/221639/, CC0 1.0
+  "bombay road noise.mp3" by rhadniel, https://freesound.org/s/275558/, CC BY 3.0
+  "1.MUMBAI TRAFFIC.aif" by rohanpp786, https://freesound.org/s/319360/, CC0 1.0
+  "bus_india.WAV" by Anton, https://freesound.org/s/22721/, CC BY 3.0
+  "IND_RICKSHAW_TAILPIPE_ENGINE_RUN.wav" by StephenSaldanha, https://freesound.org/s/121886/, CC BY 3.0
+  "BulletSilencer.wav" by absent1010, https://freesound.org/s/195655/, CC BY 3.0
+  "Crow Call, Single, A.wav" by InspectorJ (www.jshaw.co.uk), https://freesound.org/s/418262/, CC BY 3.0
+  "Crows-Clean_mixdown.wav" by 16coreyn, https://freesound.org/s/389609/, CC0 1.0
+  "Parakeet.wav" by RSilveira_88, https://freesound.org/s/216203/, CC BY 3.0
+  "sparrows.wav" by soundbytez, https://freesound.org/s/108773/, CC BY 3.0
+  "Barking dog far away" by dersuperanton, https://freesound.org/s/433697/, CC BY 3.0
+  "Dogs barking 5" by Jagadamba, https://freesound.org/s/387690/, CC BY 3.0
+  "Dogs barking 4" by Jagadamba, https://freesound.org/s/387683/, CC BY 3.0
+  "Dogs barking 1" by Jagadamba, https://freesound.org/s/387686/, CC BY 3.0
+  "Barking 3.wav" by Mrthenoronha, https://freesound.org/s/420448/, CC0 1.0
+  "CowMoo HorsesNeight 170917_1223.wav" by klankbeeld, https://freesound.org/s/403233/, CC BY 3.0
+  "bicycle-bell_03.wav" by newagesoup, https://freesound.org/s/383594/, CC0 1.0
+  "Bell Ring" by qubodup, https://freesound.org/s/168709/, CC0 1.0
+  "Lenznbua Motorbike single 2.mp3" by lenznbua, https://freesound.org/s/412437/, CC0 1.0
+  "Passing motorcycle.wav" by JanIsAGuy, https://freesound.org/s/432804/, CC0 1.0
+  "scooter_pass-by_speed up3.wav" by buddhabeats, https://freesound.org/s/168479/, CC BY 3.0
+  "CPI Scooter Fast Start and acceleration.wav" by loljames, https://freesound.org/s/97159/, CC BY 3.0
+  "WaHi Airbrakes blast.mp3" by chripei, https://freesound.org/s/393663/, CC0 1.0
+  "construction.wav" by chhavi, https://freesound.org/s/187865/, CC0 1.0
+  "KOLLAM.WAV" by aumguy, https://freesound.org/s/162438/, CC0 1.0
+  "car idle" by Sevin7, https://freesound.org/s/269771/, CC0 1.0
+  "Car engine running 1" by Jagadamba, https://freesound.org/s/387671/, CC BY 3.0
+  "auto truck van ride int driving high speed highway engine purr.flac" by kyles, https://freesound.org/s/404975/, CC0 1.0
+  "engine_One_level_6.wav" by RichieMcMullen, https://freesound.org/s/386789/, CC0 1.0
+  "BusIdling.wav" by timdrussell, https://freesound.org/s/51834/, CC BY 3.0
+  "Moto on_01.wav" by ElementRS2, https://freesound.org/s/343688/, CC BY 3.0
+  "PressureCooker.wav" by eduardogon, https://freesound.org/s/383368/, CC0 1.0
+
+Pictures of house walls, shops, shutters, brick, ground and hanging clothes in city/walls.webp: made with AI (FLUX.2 klein 4B by Black Forest Labs, Apache License 2.0). They show no real house.
+Voice of Tony inside the game: VoxCPM2 (OpenBMB, Apache License 2.0), an invented voice.
+Light bar of the police cars, barricades, ribbed floor of the aircraft bridge: my own work.
