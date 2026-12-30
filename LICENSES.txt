@@ -146,3 +146,6 @@ Real street sounds in city/fx.mp3: recordings of Freesound.org users from the FS
 Pictures of house walls, shops, shutters, brick, ground and hanging clothes in city/walls.webp: made with AI (FLUX.2 klein 4B by Black Forest Labs, Apache License 2.0). They show no real house.
 Voice of Tony inside the game: VoxCPM2 (OpenBMB, Apache License 2.0), an invented voice.
 Light bar of the police cars, barricades, ribbed floor of the aircraft bridge: my own work.
+
+Tony's clothes, haircuts and beards (files city/tony/*): my own work. The clothes are cut and sewn from pattern pieces and draped by an own cloth solver, the hair is made strand by strand. The body underneath, used only to fit the clothes and for arms and legs: MakeHuman base body and skin pictures (http://www.makehumancommunity.org, CC0 1.0).
+Rooms of the clothes shop and the barber (city/tony/shop.webp, salon.webp and their light): my own models, drawn with Blender. The barber's chair: "Barber Shop Chair 01" from Poly Haven (https://polyhaven.com, CC0). The faces on the wall posters are Tony himself.
