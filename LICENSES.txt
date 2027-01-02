@@ -151,7 +151,7 @@ Light bar of the police cars, barricades, ribbed floor of the aircraft bridge: m
 Tony's clothes, haircuts and beards (files city/tony/*): my own work. The clothes are cut and sewn from pattern pieces and draped by an own cloth solver, the hair is made strand by strand. The body underneath, used only to fit the clothes and for arms and legs: MakeHuman base body and skin pictures (http://www.makehumancommunity.org, CC0 1.0).
 Rooms of the clothes shop and the barber (city/tony/shop.webp, salon.webp and their light): my own models, drawn with Blender. The barber's chair: "Barber Shop Chair 01" from Poly Haven (https://polyhaven.com, CC0). The faces on the wall posters are Tony himself.
 
-Shapes of thirteen cars (files city/cars/*): made from models that their authors share on Sketchfab. I took off badges and lettering, changed colours, glass, wheels and doors and made them simpler for the game. Thank you to:
+Shapes of thirteen cars and two two-wheelers (files city/cars/*): made from models that their authors share on Sketchfab. I took off badges and lettering, changed colours, glass, wheels and doors and made them simpler for the game. Thank you to:
   swift.bin: "Suzuki Swift" by Casacade Models, https://sketchfab.com/3d-models/218c3c0c6afd4d0eb343bd50d8868fd0, CC BY 4.0
   wagonr.bin: "Maruti suzuki wagon r" by Gouravsuthar, https://sketchfab.com/3d-models/e6a63979813c4ee8953a740f05aa3d9e, CC BY 4.0
   vento.bin: "Volkswagen Polo sedan" by poormancantaffordto3dmodels, https://sketchfab.com/3d-models/004bef020bb34445b2b31e97552cd421, CC BY 4.0
@@ -165,6 +165,8 @@ Shapes of thirteen cars (files city/cars/*): made from models that their authors
   q7.bin: "2015 Audi Q7" by razor24, https://sketchfab.com/3d-models/65917c52e0b24f1289126128600ed7aa, CC BY 4.0
   scorpio.bin: "Scorpio (high poly)" by Gouravsuthar, https://sketchfab.com/3d-models/72d817ff5bb5467a9a4af5b8bcec3049, CC BY 4.0
   tucson.bin: "2015 Hyundai Tucson" by razor24, https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589, CC BY 4.0
+  b_pulsar.bin: "pulsar 135 ls" by e-restrepo1114, https://sketchfab.com/3d-models/36d04d99171e4d59b540c25d8650dbd5, CC BY 4.0
+  b_fasc.bin: "scooter" by TiqKai, https://sketchfab.com/3d-models/c1cd90e4a11c43b0bcab34a6fac6c9c7, CC BY 4.0
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. The makers of the real cars have nothing to do with this game.
 New clothes of the people in the streets (files city/p_n*.bin, city/p_w*.bin): my own work, cut and sewn from pattern pieces and draped by an own cloth solver, on MakeHuman base bodies (CC0). Their heads (files city/p_h_*.bin): made from the Microsoft Rocketbox Avatar Library (see 1).
 Trees of the streets (js/trees.js): my own shapes, bark and twigs from free scans of Poly Haven (CC0).
